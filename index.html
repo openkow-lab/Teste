@@ -194,8 +194,12 @@
 <footer>
   <div class="wrap">
     <img src="assets/logo-udesc.png" alt="UDESC – Universidade do Estado de Santa Catarina">
-    <p>Laboratório de Ciência da Política (CidaPOL) · Universidade do Estado de Santa Catarina</p>
-  </div>
+<div>
+  <p>Laboratório de Ciência da Política (CidaPOL) · Universidade do Estado de Santa Catarina</p>
+  <p>Conteúdo licenciado sob
+    <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="license noopener">CC BY 4.0</a>,
+    salvo indicação em contrário em cada item.</p>
+</div>
 </footer>
 
 <script>
@@ -236,6 +240,7 @@
       card.appendChild(el("h3",null,d.titulo));
       card.appendChild(el("p","meta",[d.autor,d.tipo,d.ano].filter(Boolean).join(" · ")));
       if(d.resumo) card.appendChild(el("p",null,d.resumo));
+      if(d.licenca) card.appendChild(el("p","meta","Licença: " + d.licenca));
       var rod = el("div","rodape");
       (d.tags||[]).forEach(function(t){
         var c = el("button","chip",t); c.type = "button";
