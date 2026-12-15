@@ -93,7 +93,8 @@ As normas do laboratório (coautoria, declaração de uso de IA, nota de partici
 
 ## Licença
 
-*A definir.*
+Conteúdo licenciado sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), salvo indicação em contrário em cada item. O texto completo está no arquivo [LICENSE](LICENSE).
+
 ---
 
 ## Contato
