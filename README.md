@@ -27,10 +27,12 @@ Repositório de acesso aberto do **CidaPOL – Laboratório de Ciência da Polí
 Teste/
 ├── index.html          # página inicial (lê data/pesquisas.json)
 ├── README.md           # este arquivo
+├── LICENSE             # texto legal da licença
 ├── assets/             # logos e imagens do site
 ├── data/
 │   └── pesquisas.json  # catálogo do acervo
-└── documentos/         # arquivos (PDFs etc.) referenciados no catálogo
+├── documentos/         # arquivos (PDFs etc.) referenciados no catálogo
+└── normas/             # normas e diretrizes do laboratório
 ```
 
 O site é estático e publicado pelo **GitHub Pages**. Cada vez que um arquivo é alterado no ramo `main`, a página é atualizada em um a dois minutos.
