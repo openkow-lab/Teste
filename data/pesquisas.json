@@ -7,6 +7,7 @@
     "ano": 2024,
     "resumo": "Sobre Process Tracing e a pesquisa nas Ciências Políticas",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "documentos/qca_process_tracing.pdf",
     "tags": ["artigo", "pesquisa"]
   },
@@ -18,6 +19,7 @@
     "ano": 2021,
     "resumo": "Modelo de TCC/Escrita usada no cIdaPOL",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "documentos/tcc_clara_guesser.pdf",
     "tags": ["TCC", "pesquisa", "modelo"]
   },
@@ -29,6 +31,7 @@
     "ano": 2021,
     "resumo": "Modelo de Tese/Escrita usada no cIdaPOL",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "documentos/tese_evelise.pdf",
     "tags": ["tese", "pesquisa", "modelo"]
   },
@@ -40,6 +43,7 @@
     "ano": 2017,
     "resumo": "Modelo de Tese/Escrita usada no cIdaPOL",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "documentos/tese_samira.pdf",
     "tags": ["tese", "pesquisa", "modelo"]
   },
@@ -51,6 +55,7 @@
     "ano": 2021,
     "resumo": "Modelo de Dissertação/Escrita usada no cIdaPOL",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "documentos/dissertacao_patricia_almeida.pdf",
     "tags": ["dissertação", "pesquisa", "modelo"]
   },
@@ -62,6 +67,7 @@
     "ano": 2020,
     "resumo": "Este livro tem como foco a revisão sistemática da literatura, conhecida pela sigla RSL. Seu objetivo é apresentar orientações práticas para a realização de suas diferentes etapas e fases, dedicando especial atenção aos processos de busca e seleção dos estudos.",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "documentos/producao_do_conhecimento_vol1.pdf",
     "tags": ["Livro", "RSL", "metodologia", "guia"]
   },
@@ -73,6 +79,7 @@
     "ano": 2024,
     "resumo": "Guia prático para pesquisadores sobre o uso ético e responsável da IA generativa na pesquisa científica. Publicado pela Editora Intercom (São Paulo), ISBN 978-85-8208-142-6.",
     "acesso": "publico",
+    "licenca": "CC BY 4.0",
     "link_arquivo": "normas/diretrizes-uso-etico-ia-generativa.pdf",
     "tags": ["Livro", "IA", "ética", "guia", "normas"]
   }
