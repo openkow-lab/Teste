@@ -93,13 +93,12 @@ As normas do laboratório (coautoria, declaração de uso de IA, nota de partici
 
 ## Licença
 
-*A definir.* Sugestão para dados e textos de ciência aberta: [Creative Commons Atribuição 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Defina a licença com a coordenação do laboratório antes de publicar.
-
+*A definir.*
 ---
 
 ## Contato
 
-*Incluir aqui o e-mail institucional do laboratório ou do responsável pelo repositório.*
+cidapol.lab@gmail.com
 
 ---
 
